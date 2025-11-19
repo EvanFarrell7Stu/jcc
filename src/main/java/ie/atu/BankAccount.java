@@ -17,9 +17,6 @@ this.Name=Name;
 this.balance=balance;
 }
 
-public BankAccount(){
-}
-
 
 public String getAccNO(){
     return accNO;
