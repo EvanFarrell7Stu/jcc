@@ -18,6 +18,7 @@ this.balance=balance;
 }
 
 
+
 public String getAccNO(){
     return accNO;
 }
